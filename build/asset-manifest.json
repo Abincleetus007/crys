@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ecdd3509.css",
+    "main.js": "/static/js/main.2b846ca3.js",
+    "static/js/453.af6def96.chunk.js": "/static/js/453.af6def96.chunk.js",
+    "static/media/This Traditional Courtyard Home Honors Kerala's Vernacular Architecture (Home Tour)..mp4": "/static/media/This Traditional Courtyard Home Honors Kerala's Vernacular Architecture (Home Tour)..07cadf5d13e15b28a250.mp4",
+    "static/media/banner.jpg": "/static/media/banner.f6fe9b9ef3d068ea9998.jpg",
+    "index.html": "/index.html",
+    "main.ecdd3509.css.map": "/static/css/main.ecdd3509.css.map",
+    "main.2b846ca3.js.map": "/static/js/main.2b846ca3.js.map",
+    "453.af6def96.chunk.js.map": "/static/js/453.af6def96.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ecdd3509.css",
+    "static/js/main.2b846ca3.js"
+  ]
+}
